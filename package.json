@@ -1,0 +1,17 @@
+{
+  "name": "sorteador-grunt",
+  "version": "1.0.0",
+  "description": "Exercício Grunt com LESS e Uglify",
+  "main": "index.js",
+  "scripts": {
+    "grunt": "grunt"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "grunt": "^1.6.1",
+    "grunt-contrib-less": "^3.0.0",
+    "grunt-contrib-uglify": "^5.2.2"
+  }
+}

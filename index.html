@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Sorteador Grunt</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="dist/css/style.min.css">
+
+  <!-- Fonte Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <main class="container">
+    <h1>🎲 Sorteador Inteligente</h1>
+    <p class="subtitle">Escolha o tipo de sorteio e informe os valores</p>
+
+    <!-- Tipo de sorteio -->
+    <div class="option-group">
+      <label>
+        <input type="radio" name="tipo" value="nome" checked>
+        Sortear nomes
+      </label>
+
+      <label>
+        <input type="radio" name="tipo" value="numero">
+        Sortear números
+      </label>
+    </div>
+
+    <!-- Entrada -->
+    <div class="input-group">
+      <input
+        type="text"
+        id="lista"
+        placeholder="Ex: Ana, João, Maria ou 10, 25, 42"
+      >
+      <small>Separe os valores por vírgula</small>
+    </div>
+
+    <!-- Botão -->
+    <button class="btn-sortear" onclick="sortear()">🎯 Sortear</button>
+
+    <!-- Resultado -->
+    <div id="resultado" class="resultado"></div>
+  </main>
+
+  <script src="dist/js/sorteador.min.js"></script>
+</body>
+</html>
